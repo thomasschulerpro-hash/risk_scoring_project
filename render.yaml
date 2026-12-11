@@ -1,0 +1,10 @@
+# Blueprint Render (déploiement en un clic depuis le dépôt).
+# Render > New > Blueprint > sélectionner ce dépôt. Build à partir du Dockerfile.
+services:
+  - type: web
+    name: credit-scoring-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeploy: true
+    healthCheckPath: /

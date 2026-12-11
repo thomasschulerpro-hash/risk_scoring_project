@@ -1,0 +1,7 @@
+{
+  "cost_fn": 10.0,
+  "cost_fp": 1.0,
+  "threshold_analytique": 0.09091,
+  "threshold_empirique": 0.09,
+  "threshold": 0.09
+}

@@ -1,0 +1,16 @@
+# Contexte de build minimal (évite d'envoyer données brutes, venv, git…)
+data/
+.venv/
+venv/
+.git/
+.github/
+notebooks/
+reporting/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+*.md

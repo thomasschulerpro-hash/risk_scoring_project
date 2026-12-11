@@ -1,0 +1,42 @@
+# --- Données ---
+data/raw/
+data/processed/*.parquet
+# On autorise les exports CSV, mais pas les gros fichiers bruts
+# data/processed/*.csv
+
+# --- Modèles sérialisés ---
+# Les pipelines .joblib sont versionnés pour que l'API et la démo fonctionnent
+# directement après un clone. Exclure au cas par cas tout artefact volumineux.
+models/*.pkl
+models/*.txt
+
+# --- Environnements Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Jupyter / IDE ---
+.vscode/
+.idea/
+*.ipynb_checkpoints
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+
+# --- config locale ---
+.env
+*.local
+
+# --- Fichiers temporaires de reporting ---
+reporting/*.tmp
+
+# --- Divers ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+anaconda_projects/
