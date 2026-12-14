@@ -1,5 +1,8 @@
 # Moteur de scoring crédit : probabilité de défaut (PD)
 
+[![Ouvrir la démo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://riskscoringproject1-thomas-schuler-pro.streamlit.app)
+
+Démo en ligne : https://riskscoringproject1-thomas-schuler-pro.streamlit.app
 
 Projet end-to-end, de l'exploration des données à une API de scoring explicable et une démo
 interactive. Objectif métier : estimer la probabilité de défaut (PD) d'un emprunteur.
@@ -37,8 +40,10 @@ l'esprit de la documentation modèle attendue en risque.
 
 ## Démarrage rapide (démo)
 
-Lancer la démo Streamlit ne demande ni les données Kaggle ni d'entraînement : les modèles sont
-fournis dans le dépôt (environ 3 Mo).
+Démo en ligne, sans rien installer : https://riskscoringproject1-thomas-schuler-pro.streamlit.app
+
+Lancer la démo Streamlit en local ne demande ni les données Kaggle ni d'entraînement : les modèles
+sont fournis dans le dépôt (environ 3 Mo).
 
 ```bash
 python -m venv .venv ; .\.venv\Scripts\Activate.ps1   # macOS / Linux : source .venv/bin/activate
